@@ -13,3 +13,6 @@ config.local.*
 真实资料/
 待删*/
 待删备份*/
+__pycache__/
+*.pyc
+*.pyo
